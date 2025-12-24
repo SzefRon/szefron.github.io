@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML Page</title>
+
+    <script src="https://www.desmos.com/api/v1.11/calculator.js?apiKey=dcb31709b452b1cf9dc26972add0fda6"></script>
+    <script src="https://unpkg.com/ml5@1.2.1/dist/ml5.js"></script>
+</head>
+<body>
+
+    <div style="display: flex; gap: 20px; align-items: flex-start;">
+        <div id="calculator" style="width: 700px; height: 700px;"></div>
+        <div style="display: flex; flex-direction: column; gap: 20px; align-items: flex-start;">
+            <canvas id="webcanvas"></canvas>
+            <label id="error_label"></label>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
